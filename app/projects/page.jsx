@@ -20,7 +20,7 @@ export default function ProjectsPage() {
       title: "Aleem's Portfolio",
       desc: "A secure and fast digital payment system with dashboard & analytics.",
       tech: "HTML5,Tailwind CSS, JS Next.js, ",
-      link: "https://your-primepay-link.com",
+      link: "https://aleem-s-portfolio.vercel.app/",
       logo: "web.jpg", // Replace with your logo
     },
   ];
